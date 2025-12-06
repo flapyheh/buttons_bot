@@ -20,5 +20,5 @@ def load_config(path : str | None = None) -> config:
     env.read_env(path)
     return config(
         bot=Bot(token=env('BOT_TOKEN')),
-        log=LogSettings(level=env('LOG_LEVEL'), format=env('LOG_FORMAT'))
+        log_settings=LogSettings(log_level=env('LOG_LEVEL'), log_format=('LOG_FORMAT'))
     )

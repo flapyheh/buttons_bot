@@ -8,7 +8,7 @@ from handlers import user, other
 async def main() -> None:
     bot_config : config = load_config()
     logging.basicConfig(
-        format = bot_config.log_settings.log_format,
+        format = '%(asctime)s - %(levelname)s - %(message)s',
         level = bot_config.log_settings.log_level
     )
 
